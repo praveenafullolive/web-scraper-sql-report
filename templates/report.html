@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Quotes Report</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h1 { color: #333; }
+    </style>
+</head>
+<body>
+
+    <h1>Quotes</h1>
+    <ul>
+        {% for row in data %}
+            <li>{{ row[0] }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Top Authors</h2>
+    <ul>
+        {% for row in top_authors %}
+            <li>{{ row[0] }} - {{ row[1] }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
+
